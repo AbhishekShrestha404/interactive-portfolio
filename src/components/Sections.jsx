@@ -141,7 +141,7 @@ const PROJECTS = [
 function Shot({ slug, title, n }) {
   const [missing, setMissing] = useState(false);
   return (
-    <div className={`shot${slug === 'mavya' ? ' shot--mavya' : ''}`}>
+    <div className={`shot${slug === 'mavya' ? ' shot--mavya' : ''}${slug === 'job-tracker' ? ' shot--job-tracker' : ''}`}>
       {missing
         ? <span>Project screenshot {n}</span>
         : <img src={`/projects/${slug}.png`} alt={`${title} screenshot`} loading="lazy" onError={() => setMissing(true)} />}
