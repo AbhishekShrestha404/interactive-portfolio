@@ -127,14 +127,14 @@ const PROJECTS = [
     tech: ['React', 'Node.js', 'Express', 'Vite', 'Vercel', 'Render', 'Supabase'], links: [['Live demo', 'https://mavya-rose.vercel.app'], ['GitHub', 'https://github.com/AbhishekShrestha404/inventory-management-system']]
   },
   {
-    slug: 'job-tracker', kind: 'Full-stack', title: 'Job Application Tracker',
+    slug: 'job-tracker', kind: 'Full-stack Web App', title: 'Job Application Tracker',
     text: 'A Kanban board for tracking job applications by status, with deadlines and notes, so nothing in a job search slips through.',
-    tech: ['React', 'Express', 'MongoDB'], links: [['Live demo', 'https://track-my-job-2026.vercel.app'], ['GitHub', 'https://github.com/AbhishekShrestha404/job-tracker']]
+    tech: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Gemini API', 'JWT', 'Google OAuth', 'Resend', 'Cloudflare Turnstile', 'Vercel', 'Render', 'Github'], links: [['Live demo', 'https://track-my-job-2026.vercel.app'], ['GitHub', 'https://github.com/AbhishekShrestha404/job-tracker']]
   },
   {
     slug: 'vyomiteMobandLap', kind: 'Web Redesign', title: 'Vyomite Website Redesign',
     text: 'A look at the research, structure, and visual system behind my redesign of Vyomite’s website.',
-    tech: ['Figma', 'UI/UX'], links: [['Read case study', '/case-study/vyomite']]
+    tech: ['Figma', 'UI/UX', 'Design System', 'Prototyping', 'User Flow'], links: [['Read case study', '/case-study/vyomite']]
   },
 ];
 
